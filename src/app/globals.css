@@ -1,4 +1,8 @@
 @import "tailwindcss";
+@plugin "daisyui";
+
+@source "../app/**/*.{js,jsx,ts,tsx}";
+@source "../components/**/*.{js,jsx,ts,tsx}";
 
 :root {
   --background: #ffffff;
